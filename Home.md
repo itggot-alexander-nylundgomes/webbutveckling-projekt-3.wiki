@@ -1,34 +1,46 @@
 2019-03-14
 
-Vad gick bra?
+## Vad gick bra?
+
 Jag fick helt färdigt layouten på första sidan. Personligen tycker jag färgerna, vilket är en triad, är hur snygga som helst. Jag har nu valt att sälja tröjor på webbshoppen, även fast jag hade det som samma vara förra gången. Detta gör jag för att enkelt kunna titta tillbaka på det förra projektet och se vad jag kunde förbättrat och ta med dessa förbättringar i detta projektet.
 Jag hade först problem med mina product windows (vilket är de fönster som just nu innehåller priser, typ av produkt, kundvagnen som används för att lägga till produkten i varukorgen, och i framtiden en bild) grid då det krånglade extremt mycket. Jag insåg att det var en massa div:ar som var missplacerade. Jag hade även problem med att få pris texten och samt produktstyps texten att fungera bra tillsammans. Detta var på grund av att jag hade tilldelat elementet h1 en massa information vilket krockade med dessa. Detta fick jag lösa genom att tillkalla det h1 elementet som krånglade en klass (vilket nu kallas "Name"). Dessutom såg det konstigt ut när texterna var identiska vilket var varför jag satte en lättare vikt på den texten under. Detta inspirerades jag av Zalandos webbshop som har liknande stil.
 På förra projektet insåg jag vikten av att strukturera upp CSS:en, då det projektets CSS var runt 550 rader, vilket jag då gjorde nu. Detta underlättar extremt mycket.
 
-Vad gick sämre?
+## Vad gick sämre?
+
 Detta enda jag har att grubbla på nu är hur produkternas priser visar en liten kant. Detta är sjukt störande, dock vet jag inte om det är webbläsaren som jobbar sig igen eller om det är kod i product windows:en som behöver ändras.
 
-Vad ska jag göra nästa gång?
+## Vad ska jag göra nästa gång?
+
 Nästa gång ska jag börja utveckla min meny och lite fler sidor. Dessa sidor ska vara en REA sida, en About Us sida samt en varukorgs sida.
+
+## Några grejer att fundera på:
+-Just nu är subheadern sticky vilket är bra för användarvänligheten, dock blir det lite konstigt med kundvagnen. Sätta border runt kundvagnen?
 
 2019-03-14
 
-Vad gick bra?
+## Vad gick bra?
+
 Skisserna blev färdiga och jag började utveckla hemsidan för telefonen. Jag kom en någorlunda bit framåt men hade oerhört många problem. 
 
-Vad gick sämre?
+## Vad gick sämre?
+
 För det första hade jag stora problem med att flytta och placera grejer rätt. Jag ville också att mina ikoner skulle vara outlined, en funktion som material-icons hemsida säger ska funka men det tog bara 30 min av min tid istället. Jag fick det aldrig att funka :(. Efter detta såg jag att en tunn vit rand fanns på vänstra sidan och detta försökta jag fixa. Det visade sig vara ett element som hade bredden 100 vw som spökade. Dock skapades en ny, fetare vit linje på andra sidan. Detta fixades genom att först stänga av höjden på headern och sedan sätta på den igen. Varför detta funkade kommer jag aldrig få veta antagligen.
 
-Vad ska jag göra nästa gång?
+## Vad ska jag göra nästa gång?
+
 Bara sitta och fortsätta koda. 
 
-2019-03-07
+### 2019-03-07
 
-Vad gick bra?
+## Vad gick bra?
+
 Jag blev nästan klar med alla skisser, både på mobilversionen och datorversionen. Jag blev faktiskt riktigt nöjd med färgvalet vilket jag kom på genom att ta fram en triad i adobe cc's color wheel. Färgerna består av rosa, blått samt en guldaktig gul färg vilket jag inte tror att jag kommer använda men ifall jag väljer att ta fram fler färger kommer jag antagligen köra på den.
 
-Vad gick mindre bra?
+## Vad gick sämre?
+
 Jag vet fortfarande inte vad jag ska sälja vilket jag måste lista ut. Jag är lite sugen på att sälja skor eller liknade men detta kan bli problem ifall jag inte hittar bilder som saknar copyright. 
 
-Vad ska du göra nästa gång?
+## Vad ska du göra nästa gång?
+
 Lista ut vad jag ska ha för produkter, tänka ut och göra lite mer material i skisserna så att det finns lite mer i dom.
