@@ -1,4 +1,4 @@
-2019-03-14
+### 2019-03-14
 
 ## Vad gick bra?
 
@@ -17,7 +17,7 @@ Nästa gång ska jag börja utveckla min meny och lite fler sidor. Dessa sidor s
 ## Några grejer att fundera på:
 -Just nu är subheadern sticky vilket är bra för användarvänligheten, dock blir det lite konstigt med kundvagnen. Sätta border runt kundvagnen?
 
-2019-03-14
+### 2019-03-14
 
 ## Vad gick bra?
 
