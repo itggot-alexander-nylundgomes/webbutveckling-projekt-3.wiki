@@ -17,6 +17,8 @@ Nästa gång ska jag börja utveckla min meny och lite fler sidor. Dessa sidor s
 ## Några grejer att fundera på:
 -Just nu är subheadern sticky vilket är bra för användarvänligheten, dock blir det lite konstigt med kundvagnen. Sätta border runt kundvagnen?
 
+-Är rätt så skit på javascript och vill bli bättre där samtidigt som det tar lång tid att göra nya product windows. Kanske kan jag göra ett litet program som styrs från kommandotolken som tar en exakt kopia av koderna för product windows:en och sätter in dom i DOM-trädet? Hade varit liiiit, behöver isåfall ändra gridet i main-elementet där de ligger till ett flex istället. 
+
 ### 2019-03-14
 
 ## Vad gick bra?
