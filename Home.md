@@ -1,3 +1,14 @@
+2019-03-14
+
+Vad gick bra?
+Skisserna blev färdiga och jag började utveckla hemsidan för telefonen. Jag kom en någorlunda bit framåt men hade oerhört många problem. 
+
+Vad gick sämre?
+För det första hade jag stora problem med att flytta och placera grejer rätt. Jag ville också att mina ikoner skulle vara outlined, en funktion som material-icons hemsida säger ska funka men det tog bara 30 min av min tid istället. Jag fick det aldrig att funka :(. Efter detta såg jag att en tunn vit rand fanns på vänstra sidan och detta försökta jag fixa. Det visade sig vara ett element som hade bredden 100 vw som spökade. Dock skapades en ny, fetare vit linje på andra sidan. Detta fixades genom att först stänga av höjden på headern och sedan sätta på den igen. Varför detta funkade kommer jag aldrig få veta antagligen.
+
+Vad ska jag göra nästa gång?
+Bara sitta och forsätta koda. 
+
 2019-03-07
 
 Vad gick bra?
