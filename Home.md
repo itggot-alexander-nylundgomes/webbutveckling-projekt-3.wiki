@@ -1,3 +1,17 @@
+### 2019-03-17
+## Vad gick bra?
+Jag lyckades skapa en js funktion som skapade nya product windows men den funkade inte så bra eftersom den tilldelade massa element till redan gjorda element. Jag vet varför det händer men jag vet inte exakt hur jag ska kringå det. Jag skulle kunna göra spearata funktioner i den främsta funktion, new_products, där elementen läggs in samtidigt. Detta kommer antagligen funka en enda gång och sedan förstöra altl om man kör funktionen igen eftersom den slänger in massa element i klara product-windows. Detta kan man "lösa" på ett sätt vad jag vet just nu och det är att ge funktionen en variabel som berättar hur många product-windows den ska göra. Som sagt funkar det en enda gång, men då skulle man typ iallafall kunna göra 50 stycken. Vet inte om jag kommer fortsätta utveckla funktionen, iallafall inte tills jag får en snilleblix och kan lösa det :///. 
+
+Jag fick dock färdigt min meny och den funkar bra, inga problem där inte iallafall. Jag tyckte den blev snygg, med att meny knappen sitter fast i menyn, dock önskar jag att jag kunde fått till koden på ett snyggare sätt för att få till den formen. Kanske kan jag sätta position: sticky; på menyknappen och definera att den ska hänga ihop med menyn när man trycker på den? Det hade sätt likadant ut som det gör nu men då att man inte haft det osynliga tomrummet som egentligen är menyn, under knappen. Detta vill jag ändra så att man kan trycka på grejer under meny knappen. Juts nu är det rätt så skum lösning.
+
+## Vad gick sämre?
+
+Min js funktion och min nutida lösning på menyn. Båda måste ändras.
+
+## Vad ska jag göra nästa gång?
+
+Lösa menyknappen, utveckla de andra sidorna samt sätta ett gap så det blir lite mer space mellan mina product-windows. Känns lite tight på y-axeln just nu.
+
 ### 2019-03-14
 
 ## Vad gick bra?
