@@ -1,5 +1,22 @@
-### 2019-03-17
+### 2019-03-18
+
 ## Vad gick bra?
+
+Jag fick jättemycket gjort och för tillfället finns det inga problem som behöver lösas, förutom JS funktionen. Först lyckades jag ändra menyn som jag planerade att göra, vilket betyder att nu finns det inte ett osynligt element mitt på skärmen konstant som försvårar att trycka på grejer. Jag löste det på ungefär det sättet som jag planerade att göra, genom att dela upp menyn och meny knappen till två delar och sedan sätta dom brevid varandra med ett avstånd på 0. När man sedan trycker på menyknappen så åker de båda ut på skärmen. Dock stötte jag på ett problem med detta sättet när jag skulle sätta en border runt alltihopa men detta löste jag genom att sätta ett grid inuti menyn och sedan en låda som bara agerar som border. Kanske inte det snyggaste sättet att lösa det på, men det funkade utan problem och det finns inga komplikationer med det. Jag placerade sedan länkarna till de andra html sidorna inuti det elementet. 
+Jag hittade även en snygg bild som jag photoshoppade lite eftersom den var runt 6000 pixlar i höjd. Här stötte jag på mitt största problem. Min kundvagn som sitter i subheadern hade nästan exakt samma färg som just den lilla delen av bilden den satt i. Detta var ett stort problem då den blev näst intill osynlig när den satt där. Jag kom på att en border skulle hjälpa men det var otroligt svårt att få till en border på ikonen då webbläsaren istället satte borden runt den osynliga fyrkanten kring ikonen. Efter lång tid hittade jag border generators till text vilket löste problemet. Den största förändringen jag gjorde var att sätta mina product-windows i en rad på en x-axel. Det blev sjukt snyggt och gör det tusen gånger lättare för användaren då man kan få plats med oändligt många product-windows på en mycket liten yta. Dessutom tyckte jag att detta projektet började bli lite för likt mitt gamla så det var också ett plus. Det tog runt 30 min att få det att funka men det var bara runt 4-10 rader kod som behövdes och det var en mycket bra funktion att lära sig. Därefter gjorde jag några småjusteringar och tog fram några nya html sidor samt länkade varukorgsknappen till en egen html sida. Dessutom la jag på snygga skuggor lite här och där.
+
+## Vad gick sämre?
+
+Inget gick riktigt jättedåligt då jag fick färdigt alla problem. Dock borde jag tagit lite mer hänsyn till att strukturera upp koden i html. Jag följer fortfarande CSS strukturen så det är positivt.
+
+## Vad ska jag göra nästa gång?
+
+Fortsätta utveckla sidorna, börja dela upp produkter i olika kategorier, samt komma på en snygg variation mellan x-axel indelning och y-axel indelning till produkterna, då båda är snygga men funkar bäst tillsammans.
+
+### 2019-03-17
+
+## Vad gick bra?
+
 Jag lyckades skapa en js funktion som skapade nya product windows men den funkade inte så bra eftersom den tilldelade massa element till redan gjorda element. Jag vet varför det händer men jag vet inte exakt hur jag ska kringå det. Jag skulle kunna göra spearata funktioner i den främsta funktion, new_products, där elementen läggs in samtidigt. Detta kommer antagligen funka en enda gång och sedan förstöra altl om man kör funktionen igen eftersom den slänger in massa element i klara product-windows. Detta kan man "lösa" på ett sätt vad jag vet just nu och det är att ge funktionen en variabel som berättar hur många product-windows den ska göra. Som sagt funkar det en enda gång, men då skulle man typ iallafall kunna göra 50 stycken. Vet inte om jag kommer fortsätta utveckla funktionen, iallafall inte tills jag får en snilleblix och kan lösa det :///. 
 
 Jag fick dock färdigt min meny och den funkar bra, inga problem där inte iallafall. Jag tyckte den blev snygg, med att meny knappen sitter fast i menyn, dock önskar jag att jag kunde fått till koden på ett snyggare sätt för att få till den formen. Kanske kan jag sätta position: sticky; på menyknappen och definera att den ska hänga ihop med menyn när man trycker på den? Det hade sätt likadant ut som det gör nu men då att man inte haft det osynliga tomrummet som egentligen är menyn, under knappen. Detta vill jag ändra så att man kan trycka på grejer under meny knappen. Juts nu är det rätt så skum lösning.
