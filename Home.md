@@ -60,3 +60,16 @@ Jag vet fortfarande inte vad jag ska sälja vilket jag måste lista ut. Jag är 
 ## Vad ska du göra nästa gång?
 
 Lista ut vad jag ska ha för produkter, tänka ut och göra lite mer material i skisserna så att det finns lite mer i dom.
+
+## Lärar kommentar på förra projektet:
+Väldigt bra jobbat Alex!
+
+Från din utvecklingsdagbok: " Detta löste jag genom att "stänga av" vissa html element i css med "display: none;" och startade dom sedan med "display: block;"
+Precis sånt där vill jag läsa, vilka problem och hur du löste det. Mer sånt!
+
+Till nästa projekt vill jag att du:
+* Tänker på allt du lärt dig om designprinciper i Gränssnittsdesignen och applicera det.
+* Följer filstrukturen
+* Testar responsive mode i inspektorn och drar i sidan så att bredden ändras. Vad ser konstigt ut när du gör det? Hur fixar du det?
+* Har större skillnad mellan desktop och mobil
+* Har en mer komplex layout
