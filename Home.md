@@ -1,3 +1,13 @@
+### 2019-03-21
+## Vad gick bra?
+Mycket av layouten blev färdig, dessutom fick jag hjälp med att göra en js funktion som visar om kundvagnen är itryckt vid product_windsowsen.
+## Vad gick sämre?
+Att kunna lägga till produkterna i köp fältet kommer inte gå då det blir svårt.
+
+## Vad ska du göra nästa gång?
+
+Forsätta bygga layout.
+
 ### 2019-03-18
 
 ## Vad gick bra?
