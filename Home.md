@@ -1,3 +1,15 @@
+### 2019-03-26
+
+## Vad gick bra?
+Jag började lägga in massa bilder och produkter. Alla bilderna kommer från Pexels och kan användas hur som helst. Det finns inget behov av att ge fotograferna shoutouts men det uppskattas vilket gör att jag antagligen kommer ge dom hänvisningar i about-sidan.
+
+## Vad gick sämre?
+Det största problemet jag hade vart följande: bilderna i mina product-windows ska leda användaren in till produkternas enskilda sidor. Dock ska detta inte ske om användaren direkt lägger produkten i sin kundvagn från product-windowsen. Detta hände eftersom parent-elementet som kundvagnssymbolen ligger i är det element som tar användaren till produktens html-sida. Jag löste detta genom att dela upp product-windowsen i olika delar där den del av bilden som är synlig, agerar som länk. Man ser lösningen tydligast i buy_box grid-layout.
+
+## Vad ska du göra nästa gång?
+
+Nästa gång ska jag fixa min meny och ta bort produkt-sidan eftersom alla produkter ligger på framsidan. Jag ska även vidare utveckla alla produkt sidor med ett snyggt layout som jag tänkt ut, där hela sidan består av bilder som ligger på en scrollbar x-axel med all produkts-text liggandes ovanpå bilderna. Den största utmaningen med detta system är att visa för användaren att bilderna går att scrolla genom och jag bara inte suttit en img länk på bodyns css.
+
 ### 2019-03-21
 ## Vad gick bra?
 Mycket av layouten blev färdig, dessutom fick jag hjälp med att göra en js funktion som visar om kundvagnen är itryckt vid product_windsowsen.
