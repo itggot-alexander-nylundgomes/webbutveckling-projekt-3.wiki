@@ -1,3 +1,14 @@
+### 2019-03-27
+
+## Vad gick bra?
+Mobil versionen blev helt färdig. Alla produkter har nu deras enskilda sidor där man kan få lite information om produkten. Dessutom finns nu About sidan där man kan hitta länkar till alla fotografer som jag använt bilder ifrån. Jag skrev även en kort text på About sidan där jag förtydligade att sidan inte var påriktig samt att jag inte ägde några rättigheter personligen för de artiklar som finns på sidan.
+
+## Vad gick sämre?
+Just idag hade jag faktiskt inga problem som tog mycket tid. Allting flöt på ganska bra. Dock är hemsidan strax under 4 MB vilket är ganska bra men jag hade nog kunnat göra den mindre då jag valde att använda den bästa kvaliteten på bilderna. Förtydligande: själva hemsidan är 4 MB. Allt som allt är projektet runt 60 MB pga att Pexels bara har extremt höga upplösningar på sina bilder. Alltså är de andra 56 MB bestående av original bilderna men eftersom dessa inte existerar på hemsidan, ligger de inte ens i site mappen och laddas därför inte in när man går in i hemsidan. 
+
+## Vad ska du göra nästa gång?
+Utveckla datorversionen och kanske städa upp koden lite, förtydliga klassnamn, ta bort onödig kod och liknande.
+
 ### 2019-03-26
 
 ## Vad gick bra?
