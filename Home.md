@@ -1,5 +1,15 @@
 ### 2019-03-28
 ## Vad gick bra?
+Desktopversionen blev näst intill färdig. Det enda som saknas är layout för produkternas sidor. Jag kom på ett smart sätt för att lösa problemet som uppstod när element som endast skulle finnas på desktopversionen/mobilversionen skulle gömmas. Alla element som vid nåt tillfälle behövde försvinna, ex på mobilversionen fick ett id, antingen mobile eller desktop. Sedan satte jag display:none på desktopsidan/mobilesidan.
+
+## Vad gick sämre?
+Att få produkternas egna sidor att fungera. De krånglar extremt mycket.
+
+## Vad ska du göra nästa gång?
+Produktsidorna till desktopen.
+
+### 2019-03-28
+## Vad gick bra?
 Jag kom igång rejält med desktopversionen och fick en bra början på den. Jag kom på att bytta grundfärgen från den rosa färgen till den ljusblå som fanns i samma triad. 
 
 ## Vad gick sämre?
