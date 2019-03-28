@@ -1,3 +1,14 @@
+### 2019-03-28
+## Vad gick bra?
+Jag kom igång rejält med desktopversionen och fick en bra början på den. Jag kom på att bytta grundfärgen från den rosa färgen till den ljusblå som fanns i samma triad. 
+
+## Vad gick sämre?
+Allting tog ganska lång tid eftersom jag behövde hitta alla klasser som var till alla element. Det tog en stor del av tiden.
+
+## Vad ska jag göra nästa gång?
+Fortsätta utveckla alla sidor för desktop versionen och få layouten att funka på den mycket större ytan.
+
+
 ### 2019-03-27
 
 ## Vad gick bra?
