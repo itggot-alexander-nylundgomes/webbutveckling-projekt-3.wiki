@@ -1,3 +1,11 @@
+### 2019-03-29
+
+## Vad gick bra?
+Jag blev färdig med hela projektet. 
+
+## Vad gick sämre?
+Jag hade velat göra coolare funktioner som att t.ex förstora bilderna om man trycker på dom mindre bilderna i desktop versionens produkt sidor. Blev också fett onöjd med produkternas egna sidor då det fanns massor av white-space på sidorna. Detta var dock det bästa jag kunde göra med den tiden vi hade.
+
 ### 2019-03-28
 ## Vad gick bra?
 Desktopversionen blev näst intill färdig. Det enda som saknas är layout för produkternas sidor. Jag kom på ett smart sätt för att lösa problemet som uppstod när element som endast skulle finnas på desktopversionen/mobilversionen skulle gömmas. Alla element som vid nåt tillfälle behövde försvinna, ex på mobilversionen fick ett id, antingen mobile eller desktop. Sedan satte jag display:none på desktopsidan/mobilesidan.
